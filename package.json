@@ -1,0 +1,14 @@
+{
+  "name": "gif-servidor",
+  "version": "1.0.0",
+  "description": "Servidor web minimo para mostrar un GIF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "private": true
+}
