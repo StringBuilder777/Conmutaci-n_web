@@ -15,14 +15,26 @@
         place-items: center;
         background: #000;
       }
-      img {
-        max-width: 100vw;
-        max-height: 100vh;
+      .gifs {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        width: 100vw;
+        padding: 12px;
+        box-sizing: border-box;
+      }
+      .gifs img {
+        max-width: calc(50vw - 20px);
+        max-height: calc(100vh - 24px);
         object-fit: contain;
       }
     </style>
   </head>
   <body>
-    <img src="/o-balatrez.gif" alt="GIF principal" />
+    <div class="gifs">
+      <img src="/o-balatrez.gif" alt="Balatro" />
+      <img src="/teto-kasane-67-meme.gif" alt="Teto Kasane meme" />
+    </div>
   </body>
 </html>
